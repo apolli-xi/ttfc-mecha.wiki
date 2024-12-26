@@ -17,7 +17,7 @@ These mecha are designated with the prefix 1-, and are now rare. Only four are k
 This generation was designed with the lessons learned from Generation 1, and are mostly support Mecha, designed to support other Mecha and civilian forces.
 The generation is typically shorter, with the exception of `2-0000 Shattercast`, which was built on a frame originally designed to replace the aging `1-0010 Ultra Magnus`, before **Magnus**' pilot **Ambus Hammer** retired. As such, `2-000` doesn't show much of the same signatures as this series.
 
-Designed in part by **Apolli Nix** of the **Repair & Engineering Crew**, these Mech were designed & built during the transitional period as the **TTFC** became more public, and the **United Nations** began to take notice, eventually taking control of the wayward program with the installation of** Ambus Hammer** as __Brigadier General__.
+Designed in part by **Apolli Nix** of the **Repair & Engineering Crew**, these Mech were designed & built during the transitional period as the **TTFC** became more public, and the **United Nations** began to take notice, eventually taking control of the wayward program with the installation of **Ambus Hammer** as __Brigadier General__.
 As such, many of the 2nd Generation Mecha implement **Harm Reduction Technology** for their Pilots.
 
 These mecha are designated with the prefix 2-, and are also relatively rare. Despite their design improvements on the original mecha, they suffered from a lack of power due to their Fissile fuelled cores to run the upgrades, and were able to be overwhelmed by the _Kaiju_ when not operating as part of a team with ease.
