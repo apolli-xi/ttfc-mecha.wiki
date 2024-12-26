@@ -8,6 +8,7 @@
 | _Kyrhis Hir_     | **Kitty**          | `1-0013 (113)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (114)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
+| __     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | __               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
 | _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`          | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
