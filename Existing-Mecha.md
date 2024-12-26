@@ -4,9 +4,10 @@
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
 | _Dallas Killroy_ | **DROPK1K**        | `1-0008 (108)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
-| _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (110)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
-| _Kyrhis Hir_     | **Kitty**          | `1-0013 (113)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
-| _Orion Pax_      | **Optimus Prime**  | `1-0014 (114)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
+| _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (010)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
+| _Kyrhis Hir_     | **Kitty**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
+| _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
+| _Aphraï Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Pilot**             | **Pilot (Corporal)** | Alpha |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
 | __     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | __               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
