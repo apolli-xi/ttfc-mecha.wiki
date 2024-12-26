@@ -1,0 +1,14 @@
+## Details of all existing TTFC Mecha:
+
+| Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
+| :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
+| _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
+| _Dallas Killroy_ | **DROPK1K**        | `1-0008 (108)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
+| _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (110)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
+| _Kyrhis Hir_     | **Kitty**          | `1-0013 (113)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
+| _Orion Pax_      | **Optimus Prime**  | `1-0014 (114)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
+| _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
+| __               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
+| _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
+| _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`          | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
+| __               | **Arcee** | `4-0006 (406)`            | `Active`          | **Pilot**                       | **Pilot (Corporal)** | Constellation |
