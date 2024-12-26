@@ -17,3 +17,6 @@
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
 | _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`          | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
 | __               | **Arcee** | `4-0006 (406)`            | `Active`          | **Pilot**                       | **Pilot (Corporal)** | Constellation |
+
+## Pilot Bios:
+### Orion Pax (Pilot of Optimus Prime):
