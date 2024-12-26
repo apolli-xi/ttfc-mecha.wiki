@@ -1,4 +1,4 @@
-## Details of all existing TTFC Mecha:
+## TTFC Roster:
 
 | Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
