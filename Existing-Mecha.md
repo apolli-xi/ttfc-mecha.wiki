@@ -10,7 +10,7 @@
 | _Maksym Adamovych_   | **Megatron**   | `1-0011 (011)`        | `Active`            | **Unit Commander**              | **General of Delta Team & HK Outpost** | Delta |
 | _Kyrhis Hir_     | **Kitty**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
-| _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Pilot**             | **Pilot (Corporal)** | Alpha |
+| _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Ex-Pilot (Now an Underground Scavenger)**             | **Ex-Pilot (Corporal)** | Ex-Alpha  |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
 | _Rowan Fonacier_     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | _Aydin Kozak_               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
@@ -77,3 +77,4 @@ She loves spending time with her "wifey" and their adopted kids.
 As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.  
 
 ### Vanja Vuković (Pilot of Misfire):
+![A meme poster of Vanja, made by an unknown TTFC Employee. It shows Vanja with text overlaid saying "It's nothing some Ibuprofen and a CENSORED and five CENSORED and a head injury and CENSORED off and CENSORED myself can't fix." Vanja is wearing their pink & white flight suit, has medium-long black hair, and a silver stud piercing in their left ear.](https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png)
