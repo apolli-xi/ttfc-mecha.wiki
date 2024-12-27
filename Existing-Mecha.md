@@ -63,7 +63,7 @@ _A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching o
 
 > "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
 
-Kyrhis Hir [30 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
+Kyrhis Hir [34 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
 
 A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
 
@@ -88,3 +88,8 @@ As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a le
 
 _A meme poster of Vanja, made by an unknown TTFC Employee. It shows Vanja with text overlaid saying "It's nothing some Ibuprofen and a CENSORED and five CENSORED and a head injury and CENSORED off and CENSORED myself can't fix." Vanja is wearing their pink & white flight suit, has medium-long black hair, and a silver stud piercing in their left ear._  
 
+Vanja Vuković [35 Years Old] was one of the original roster of TTFC Pilots (Alpha Team). He piloted Misfire for the first 5 years of the program, going from strength to strength in the field (Despite the horrendous trauma he, like all other first-gen pilots, suffered to prepare him for the Mecha interface).
+
+He'd been trying to come up with an exit strategy for about a year when the `Cuba Incident` happened, and presented a golden opportunity. With Misfire being flung the length of the island and crashing into a military site, the rubble would help hide what happened... So he tore off the Mech's damaged arm, gritting his teeth as the interface transmitted the pain to his own arm, and set the crater ablaze. As he slowly slunk into the sea, he'd never felt more free. Maksym just caught sight of him leaving, but in the horrors of that day, he's likely forgotten all about the younger pilot's disappearing act.
+
+Misfire was officially written off as Missing In Action after the debris was cleared - it was obvious the Mecha had landed there and sustained heavy damage - but the lack of more Mecha Scrap leads some to venture Misfire is still out there, somewhere.
