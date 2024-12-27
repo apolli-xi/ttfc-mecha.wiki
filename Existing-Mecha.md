@@ -57,6 +57,10 @@ He was a member of the original **Alpha Team** until the `Cuba Incident`, at whi
 Now only seen in combat by the US-Based teams when the shit really hits the fan, **Maksym** is a commanding presence and a law unto himself when his mind is set on a goal.
 
 ### Kyrhis Hir (Pilot of Kitty):
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/KyrRef.jpg" width=50% height=50%>  
+
+_A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching one arm out to the viewer. The captioning says "TTFC: Join Us!"._
+
 > "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
 
 Kyrhis Hir [30 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, [TBD] meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
@@ -66,7 +70,10 @@ A steadfast "team dad," he’s the first to drag injured crew members to the inf
 He’s rarely seen without his emotional support mechdog, Clyde, an 8-year-old companion who’s been by his side through thick and thin. Together, they embody a quiet yet unwavering dedication to the program and its often reckless recruits.
 
 ### Orion Pax (Pilot of Optimus Prime):
-![Design of Orion & Optimus Prime for this AU - A blend of Transformers Prime Optimus Prime & A Pacific Rim Jaeger.](https://github.com/apolli-xi/ttfc-mecha/blob/main/OriRef.png)
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/OriRef.png" width=75% height=75%>  
+
+_Design of Orion & Optimus Prime for this AU - A blend of Transformers Prime Optimus Prime & A Pacific Rim Jaeger._  
+
 > "Now lookit that robot. That's what freedom personified looks like. A good American Man will pilot that." - Some dumbass President, soon to be proven wrong.  
 
 Orion [38 Years Old] is one of the original Mecha Team pilots and a seasoned veteran of the program. Having endured gruelling surgical trials to secure her place as one of the first pilots, she carries the weight of a lifetime of battles and the psychological scars to match. Constant nightmares and lingering PTSD leave her perpetually exhausted, though she never lets it stop her from suiting up and getting back into the fight.
@@ -77,4 +84,7 @@ She loves spending time with her "wifey" and their adopted kids.
 As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.  
 
 ### Vanja Vuković (Pilot of Misfire):
-![A meme poster of Vanja, made by an unknown TTFC Employee. It shows Vanja with text overlaid saying "It's nothing some Ibuprofen and a CENSORED and five CENSORED and a head injury and CENSORED off and CENSORED myself can't fix." Vanja is wearing their pink & white flight suit, has medium-long black hair, and a silver stud piercing in their left ear.](https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png)
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png" width=75% height=75%>  
+
+_A meme poster of Vanja, made by an unknown TTFC Employee. It shows Vanja with text overlaid saying "It's nothing some Ibuprofen and a CENSORED and five CENSORED and a head injury and CENSORED off and CENSORED myself can't fix." Vanja is wearing their pink & white flight suit, has medium-long black hair, and a silver stud piercing in their left ear._  
+
