@@ -44,10 +44,20 @@ Extremely friendly but more than happy to throw hands with anyone at a hat drop
 Named several of the very first mechs  
 Nobody has ever seen what’s under the helmet  
 
+### Maksym Adamovych (Pilot of Megatron):
+> "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today
+**Maksym Adamovych** is the oldest pilot in the TTFC Program, at 66 years old when our story occurs. A stoic, unflappable man, his cold demeanor on the battlefield has earned him the nickname of the Iron Sentinel, which he despises.
+
+Hailing from Crimea, in Ukraine, Maksym served with the USSR's Spetsnaz until the fall of the Union, and is a firm believer in Socialism & Communism. His Delta Team (D-Team) are responsible for a lot of the messier missions undertaken by the TTFC, and are rumoured to be used as a secret Black-Ops group by `Magnus` when needed.
+
+He was a member of the original **Alpha Team** until the `Cuba Incident`, at which point he began to form his own unit (**Delta Team**), and was given permission to form an alternative base of operations for his team in Hong Kong.
+
+Now only seen in combat by the US-Based teams when the shit really hits the fan, **Maksym** is a commanding presence and a law unto himself when his mind is set on a goal.
+
 ### Kyrhis Hir (Pilot of Kitty):
 > "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
 
-Kyrhis Hir [30 Years Old] has been with the Mecha Team program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, [TBD] meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
+Kyrhis Hir [30 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, [TBD] meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
 
 A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
 
@@ -55,7 +65,11 @@ He’s rarely seen without his emotional support mechdog, Clyde, an 8-year-old c
 
 ### Orion Pax (Pilot of Optimus Prime):
 ![Design of Orion & Optimus Prime for this AU - A blend of Transformers Prime Optimus Prime & A Pacific Rim Jaeger.](https://github.com/apolli-xi/ttfc-mecha/blob/main/OriRef.png)
-> "Now lookit that robot. That's what freedom personified looks like. A good American Man will pilot that." - Some dumbass President  
+> "Now lookit that robot. That's what freedom personified looks like. A good American Man will pilot that." - Some dumbass President, soon to be proven wrong.  
 
-Bc I mistakenly picked 14 as Ori’s number, I cant make them a fluff ball and instead made her a tired, miserable mess :c
-I suppose they have constant nightmares/PTSD, a reason why they’re always so tired, but always gotta battle so never gets enough sleep…went thru all the tortures ropes of actually becoming one of the first pilots, but never had it as bad as Kitty …she’s quite reserved and just miserable but doesn’t share her troubles because ew, grumpy and not big on fun so she’s usually by herself…probably zoned out/lost in thought half the time but good at fighting and gets serious when I comes to piloting and fighting…anyway her mech is THICC as recommended and so I doodled what i thought roughly everyone’s size was compared to Keferon’s ref with Vortex and all that
+Orion [38 Years Old] is one of the original Mecha Team pilots and a seasoned veteran of the program. Having endured gruelling surgical trials to secure her place as one of the first pilots, she carries the weight of a lifetime of battles and the psychological scars to match. Constant nightmares and lingering PTSD leave her perpetually exhausted, though she never lets it stop her from suiting up and getting back into the fight.
+
+Reserved and nervous around people, Ori keeps her struggles to herself, generally seeking solitude over camaraderie. She’s often found zoned out or lost in thought, though her focus snaps into sharp clarity when it comes to piloting her thickly armoured mech, where her skills shine in combat. Despite her outward demeanour, she’s recently taken a brighter step in life by getting engaged to Apolli, a close friend (and secret crush!) since the program's inception.
+She loves spending time with her "wifey" and their adopted kids.
+
+As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.
