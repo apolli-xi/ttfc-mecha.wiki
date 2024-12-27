@@ -8,7 +8,7 @@
 | _Dallas Killroy_ | **DROPK1K**        | `1-0008 (108)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (010)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Maksym Adamovych_   | **Megatron**   | `1-0011 (011)`        | `Active`            | **Unit Commander**              | **General of Delta Team & HK Outpost** | Delta |
-| _Kyrhis Hir_     | **Kitty**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
+| _Kyrhis Hir_     | **Lockdown**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
 | _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Ex-Pilot (Now an Underground Scavenger)**             | **Ex-Pilot (Corporal)** | Ex-Alpha  |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
@@ -40,7 +40,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
 36 years old, 6’2  
 Sleeps in the HQ two nights a week, much to his husband’s dismay  
-“Fun Dad”, as opposed to Kitty’s “serious dad”  
+“Fun Dad”, as opposed to Kyrhis' “serious dad”  
 Extremely friendly but more than happy to throw hands with anyone at a hat drop  
 Named several of the very first mechs  
 Nobody has ever seen what’s under the helmet  
@@ -56,7 +56,7 @@ He was a member of the original **Alpha Team** until the `Cuba Incident`, at whi
 
 Now only seen in combat by the US-Based teams when the shit really hits the fan, **Maksym** is a commanding presence and a law unto himself when his mind is set on a goal.
 
-### Kyrhis Hir (Pilot of Kitty):
+### Kyrhis Hir (Pilot of Lockdown):
 <img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/KyrRef.jpg" width=50% height=50%>  
 
 _A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching one arm out to the viewer. The captioning says "TTFC: Join Us!"._
