@@ -3,6 +3,8 @@
 | Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
+| _Ambus Hammer_   | **Ultra Magnus**   | `1-0001 (001)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
+| _Ambus Hammer_   | **Ultra Magnus**   | `1-0007 (007)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Dallas Killroy_ | **DROPK1K**        | `1-0008 (108)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (010)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Maksym Adamovych_   | **Megatron**   | `1-0011 (011)`        | `Active`           | **Field Commander**             | **Comamnder of Delta Team** | Delta |
@@ -21,4 +23,39 @@
 | _Neo Matrice_    | **Jazz**  | `4-0008 (408)`            | `Active`          | **Scout**                       | **Scout (Private)** | Scouting |
 
 ## Pilot Bios & Mecha References:
+### Ambus Hammer (Ex-Pilot of Ultra Magnus):
+> **"The gruff old Scottish Pilot who was one of the first brave jockeys to leash a walking nuclear reactor" - TIME Magazine.**  
+
+Ambus (who prefers to just be called Magnus or Mags) [52 Years Old] was the original Mecha Team (Alpha)'s Field Commander, and led the team through the first years of the war. Developed a repuation as a hardass who sticks to the rules, but can show a softer side when one-on-one with his crew.
+
+Wore out Mechs like nothing else. Only pilot in the original crew to go through 3 Mecha, with a fourth one ordered as a spare & partially completed before the `Cuba Incident`, when he retired from active duty.
+
+Returned to TTFC after a few years as a retired civilian as a favour to his brother, the UK's UN Ambassador. Took control of the wayward program, turfed out the bad lot to a CIA blacksite, and started running TTFC as a proper Militia, instead of a mad science project.
+
+
+### Dallas Killroy (Ex-Pilot of DROPK1K):
+> **"Oh God Not Him" - Unnamed Recruit**  
+
+First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
+36 years old, 6’2  
+Sleeps in the HQ two nights a week, much to his husband’s dismay  
+“Fun Dad”, as opposed to Kitty’s “serious dad”  
+Extremely friendly but more than happy to throw hands with anyone at a hat drop  
+Named several of the very first mechs  
+Nobody has ever seen what’s under the helmet  
+
+### Kyrhis Hir (Pilot of Kitty):
+> "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
+
+Kyrhis Hir [30 Years Old] has been with the Mecha Team program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, [TBD] meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
+
+A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
+
+He’s rarely seen without his emotional support mechdog, Clyde, an 8-year-old companion who’s been by his side through thick and thin. Together, they embody a quiet yet unwavering dedication to the program and its often reckless recruits.
+
 ### Orion Pax (Pilot of Optimus Prime):
+![Design of Orion & Optimus Prime for this AU - A blend of Transformers Prime Optimus Prime & A Pacific Rim Jaeger.](https://github.com/apolli-xi/ttfc-mecha/blob/main/OriRef.png)
+> "Now lookit that robot. That's what freedom personified looks like. A good American Man will pilot that." - Some dumbass President  
+
+Bc I mistakenly picked 14 as Ori’s number, I cant make them a fluff ball and instead made her a tired, miserable mess :c
+I suppose they have constant nightmares/PTSD, a reason why they’re always so tired, but always gotta battle so never gets enough sleep…went thru all the tortures ropes of actually becoming one of the first pilots, but never had it as bad as Kitty …she’s quite reserved and just miserable but doesn’t share her troubles because ew, grumpy and not big on fun so she’s usually by herself…probably zoned out/lost in thought half the time but good at fighting and gets serious when I comes to piloting and fighting…anyway her mech is THICC as recommended and so I doodled what i thought roughly everyone’s size was compared to Keferon’s ref with Vortex and all that
