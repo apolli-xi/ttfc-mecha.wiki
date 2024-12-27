@@ -18,9 +18,10 @@
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
 | _Bee_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
-| _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`          | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
-| __               | **Arcee** | `4-0006 (406)`            | `Active`          | **Pilot**                       | **Pilot (Corporal)** | Constellation |
-| _Neo Matrice_    | **Jazz**  | `4-0008 (408)`            | `Active`          | **Scout**                       | **Scout (Private)** | Scouting |
+| _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`    | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
+| __               | **Arcee** | `4-0006 (406)`            | `Active`    | **Pilot**                       | **Pilot (Corporal)** | Constellation |
+| _Neo Matrice_    | **Jazz**  | `4-0008 (408)`            | `Active`    | **Scout**                       | **Scout (Private)** | Scouting |
+| _Torrie O'Síoda_    | **Tailgate**  | `4-0042 (442)`     | `Active`    | **Pilot**             | **Pilot (Corporal)** | |
 
 ## Pilot Bios & Mecha References:
 ### Ambus Hammer (Ex-Pilot of Ultra Magnus):
@@ -73,4 +74,6 @@ Orion [38 Years Old] is one of the original Mecha Team pilots and a seasoned vet
 Reserved and nervous around people, Ori keeps her struggles to herself, generally seeking solitude over camaraderie. She’s often found zoned out or lost in thought, though her focus snaps into sharp clarity when it comes to piloting her thickly armoured mech, where her skills shine in combat. Despite her outward demeanour, she’s recently taken a brighter step in life by getting engaged to Apolli, a close friend (and secret crush!) since the program's inception.
 She loves spending time with her "wifey" and their adopted kids.
 
-As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.
+As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.  
+
+### Vanja Vuković (Pilot of Misfire):
