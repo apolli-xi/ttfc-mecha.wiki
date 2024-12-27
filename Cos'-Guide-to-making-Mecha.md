@@ -24,3 +24,7 @@ After that, 400 to 1000 pilots are more stable, but at this point, nobody care a
 
 Any more than 1000 you are just a soldier, raised by propaganda and else. Same as above where nobody cares about you except other pilots. You were either compatible military personnel or even a civilian in need of money or revenge. 
 (The process is always PAINFUL AND TRAUMATIZING, REGARDLESS OF YOUR NUMBER and they do experimentation with all number categories, so. If you are unlucky you can still be traumatized. And you can invent your own trauma lol).
+
+## References:
+
+Cockpit ref: https://www.tumblr.com/keferon/771062968277417984/oh-fuck-my-eyes-have-been-blessed
