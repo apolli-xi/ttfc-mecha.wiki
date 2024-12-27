@@ -45,8 +45,9 @@ Named several of the very first mechs
 Nobody has ever seen what’s under the helmet  
 
 ### Maksym Adamovych (Pilot of Megatron):
-> "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today
-**Maksym Adamovych** is the oldest pilot in the TTFC Program, at 66 years old when our story occurs. A stoic, unflappable man, his cold demeanor on the battlefield has earned him the nickname of the Iron Sentinel, which he despises.
+> "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today  
+
+**Maksym Adamovych** is the oldest pilot in the TTFC Program, at 66 years old when our story occurs. Do not let his age fool you, however - He is still a strong, stoic, & unflappable man, his cold demeanor on the battlefield has earned him the nickname of the Iron Sentinel, which he despises.
 
 Hailing from Crimea, in Ukraine, Maksym served with the USSR's Spetsnaz until the fall of the Union, and is a firm believer in Socialism & Communism. His Delta Team (D-Team) are responsible for a lot of the messier missions undertaken by the TTFC, and are rumoured to be used as a secret Black-Ops group by `Magnus` when needed.
 
