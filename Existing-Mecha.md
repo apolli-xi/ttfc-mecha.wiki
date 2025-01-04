@@ -3,7 +3,7 @@
 | Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
-| _Dallas Killroy_ | **DROPK1K**        | `0-8888 (888)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
+| _Dallas Killroy_ | **DROPK1K**        | `0-0888 (888)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0001 (001)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0007 (007)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (010)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
