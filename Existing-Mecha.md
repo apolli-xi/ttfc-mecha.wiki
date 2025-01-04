@@ -89,4 +89,12 @@ He'd been trying to come up with an exit strategy for about a year when the `Cub
 
 Misfire was officially written off as Missing In Action after the debris was cleared - it was obvious the Mecha had landed there and sustained heavy damage - but the lack of more Mecha Scrap leads some to venture Misfire is still out there, somewhere.
 
-### - Apolli Nix (Pilot of Shattercast):
+### Apolli Nix (Pilot of Shattercast):
+> **"Billionaire, Engineer, Entrepeneur... now Mecha Pilot." - TIME Magazine.**
+
+Apolli Nix [45 Years Old], Poster Child of the British Government. Graduated from Cardiff University at age 18, with a Master's Degree in Robotics & Computer Vision. Went to Oxford, then MiT, picking up Doctorates in Artificial Intelligence & Applied Software Engineering. She started her own company (Astrionix International) after leaving college, which quickly rocketed to the top of both the stock market and researching fields. She developed the first successful independently intelligent Artifical Intelligence assistant at this point, calling her Teletraan.
+
+When the kaiju attacks began, she was one of the experts drafted in by the newly-formed TTFC to work on ways to combat them. Based on her dissertation research and work on prosthetic limbs with Astrionix, she was fundamental in developing the neurolink systems used to connect Pilots to Mecha, and was extensively called upon when designing the first-generation Mechas.
+
+After falling out with the TTFC command over their bastardised approach to her research (and the horrendous affects on the pilots it was forced upon), she was demoted to a consultant, only allowed to work when needed.
+
