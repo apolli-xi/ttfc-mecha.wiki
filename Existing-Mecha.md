@@ -9,6 +9,7 @@
 | _Kyrhis Hir_     | **Lockdown**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
 | _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Ex-Pilot (Now an Underground Scavenger)**             | **Ex-Pilot (Corporal)** | Ex-Alpha  |
+| _Bartholomew Henry Allen_      | **Blurr**  | `1-0111 (111)`        | `Active`            | **Pilot** | **Pilot (Corporal)** | Support & Recon |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
 | _Rowan Fonacier_     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | _Aydin Kozak_               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
@@ -87,3 +88,5 @@ Vanja Vuković [35 Years Old] was one of the original roster of TTFC Pilots (Alp
 He'd been trying to come up with an exit strategy for about a year when the `Cuba Incident` happened, and presented a golden opportunity. With Misfire being flung the length of the island and crashing into a military site, the rubble would help hide what happened... So he tore off the Mech's damaged arm, gritting his teeth as the interface transmitted the pain to his own arm, and set the crater ablaze. As he slowly slunk into the sea, he'd never felt more free. Maksym just caught sight of him leaving, but in the horrors of that day, he's likely forgotten all about the younger pilot's disappearing act.
 
 Misfire was officially written off as Missing In Action after the debris was cleared - it was obvious the Mecha had landed there and sustained heavy damage - but the lack of more Mecha Scrap leads some to venture Misfire is still out there, somewhere.
+
+### - Apolli Nix (Pilot of Shattercast):
