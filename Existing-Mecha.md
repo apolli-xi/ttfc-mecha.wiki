@@ -3,9 +3,9 @@
 | Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
+| _Dallas Killroy_ | **DROPK1K**        | `0-8888 (888)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0001 (001)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0007 (007)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
-| _Dallas Killroy_ | **DROPK1K**        | `1-0008 (108)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
 | _Ambus Hammer_   | **Ultra Magnus**   | `1-0010 (010)`        | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
 | _Maksym Adamovych_   | **Megatron**   | `1-0011 (011)`        | `Active`            | **Unit Commander**              | **General of Delta Team & HK Outpost** | Delta |
 | _Kyrhis Hir_     | **Lockdown**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
@@ -39,11 +39,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
 36 years old, 6’2  
-Sleeps in the HQ two nights a week, much to his husband’s dismay  
-“Fun Dad”, as opposed to Kyrhis' “serious dad”  
-Extremely friendly but more than happy to throw hands with anyone at a hat drop  
-Named several of the very first mechs  
-Nobody has ever seen what’s under the helmet  
+Dallas “Dropkick” Kilroy joined the mech program in time to be assigned the number 0888. His mech, “DR0PK1K”, was a special model fitted with an advanced thrust and propulsion system that allowed for extremely high air mobility. Dropkick lost both of his legs in an accident where his harness malfunctioned and he was sent careening downward through the floor of his own cockpit. After this, he retired from active duty and instead took up the position of Senior Combat Trainer, wherein he helped the younger pilots become physically prepared to pilot the mechs.
 
 ### Maksym Adamovych (Pilot of Megatron):
 > "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today  
