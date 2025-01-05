@@ -75,7 +75,9 @@ Births:
 ## May:
 * Team Alpha deploys for the final time to stop a triple attack on Cuba.
 * Vanja Vuković presumed dead after Misfire thrown the length of the island during the attack.
+* Three other Team Alpha members left dead amidst the ruins of Shatterdome Charlie.
 * Ambus Hammer (Ultra Magnus) retires after what the media calls the `Cuba Incident`. Ultra Magnus (Mecha 111) scrapped due to heavy damage sustained, especially to fission reactor.
+* PROT-01 destroyed in Shatterdome Charlie.
 
 ## June:
 * Maksym Adamovych successfully petitions TTFC command to set up his own team (Team Delta).
