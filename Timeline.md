@@ -25,6 +25,9 @@ _Births - Torrie O'Síoda is born to a Irish mother and a Scottish father in New
 # 1999:
 _Births - Bartholomew Henry Allen born in ???, ???._
 
+# 2003:
+_Misc - Apolli Nix graduates from Cardiff University._
+
 # 2007:
 _Births - Seren Roxas born in ???, USA._
 
@@ -66,3 +69,14 @@ _Births: Finley & Rebel are born in Canada, to Cambodian parents._
 Births:
 ## January:
 * 1st January, 2010 - Ambus (Ultra Magnus) and Maksym (Megatron) begin training in the coastal areas near their bases.
+
+# 2015 - The Worst year of our Lives
+
+## May:
+* Team Alpha deploys for the final time to stop a triple attack on Cuba.
+* Vanja Vuković presumed dead after Misfire thrown the length of the island during the attack.
+* Ambus Hammer (Ultra Magnus) retires after what the media calls the `Cuba Incident`. Ultra Magnus (Mecha 111) scrapped due to heavy damage sustained, especially to fission reactor.
+
+## June:
+* Maksym Adamovych successfully petitions TTFC command to set up his own team (Team Delta).
+* Construction begins on Shatterdome Delta, in Hong Kong, HK.
