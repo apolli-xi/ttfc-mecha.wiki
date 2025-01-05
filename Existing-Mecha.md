@@ -15,7 +15,7 @@
 | _Aydin Kozak_               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
 | __                          | **Nickel**    | `2-0068 (268)`        | `Active`          | **Field Engineer & Medic**    | **Medic**            | Constellation |
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
-| _Bee_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
+| _Seren Roxas_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
 | _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`    | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
 | __               | **Arcee** | `4-0006 (406)`            | `Active`    | **Pilot**                       | **Pilot (Corporal)** | Constellation |
@@ -58,7 +58,7 @@ _A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching o
 
 > "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
 
-Kyrhis Hir [34 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
+Kyrhis Hir [37 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
 
 A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
 
