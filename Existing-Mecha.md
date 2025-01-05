@@ -34,7 +34,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 
 
 ### Dallas Killroy (Ex-Pilot of DROPK1K):
-> **"Oh God, Not Him" - Unnamed Recruit**  
+> **"Dallas Kilroy shatters the Land Speed Record at 976.4 miles per hour" - The Cairo Citizen.**  
 
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
 42 years old, 6’2  
