@@ -85,4 +85,4 @@ Births:
 
 # 2018 - 
 ## May:
-* Dallas Kilroy retires after a solo takedown of a kaiju leaves him physically disabled. The Dropkick mecha prototype is left destroyed.
+* Dallas Kilroy retires after a solo takedown of a kaiju leaves him physically disabled. The Dropkick mecha prototype was scrapped and re-used across the fleet.
