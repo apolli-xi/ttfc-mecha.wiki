@@ -5,7 +5,7 @@ _Births - Maksym Adamovych born in Odesa, Ukrainian SSR, USSR._
 _Births - Ambus Hammer born in Rosyth, Scotland, GB._
 
 # 1983:
-_Births - Dallas Kilroy born in New York City, NY State, USA._
+_Births - Dallas Kilroy born in Cairo, Illinois, USA._
 
 # 1985:
 _Births - Apolli Nix born in Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch, Wales, GB._
