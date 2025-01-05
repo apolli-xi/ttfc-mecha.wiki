@@ -37,7 +37,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 > **"Oh God, Not Him" - Unnamed Recruit**  
 
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
-36 years old, 6’2  
+42 years old, 6’2  
 Dallas “Dropkick” Kilroy joined the mech program in time to be assigned the number 0888. His mech, “DR0PK1K”, was a special model fitted with an advanced thrust and propulsion system that allowed for extremely high air mobility. Dropkick lost both of his legs in an accident where his harness malfunctioned and he was sent careening downward through the floor of his own cockpit. After this, he retired from active duty and instead took up the position of Senior Combat Trainer, wherein he helped the younger pilots become physically prepared to pilot the mechs.
 
 ### Maksym Adamovych (Pilot of Megatron):
