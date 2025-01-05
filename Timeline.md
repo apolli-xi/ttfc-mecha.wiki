@@ -34,6 +34,9 @@ _Births - Seren Roxas born in ???, USA._
 # 2008:
 _Births - Neo Matrice is born to two Royal Canadian Air Force pilots, in Cold Lake, Alberta, CA._
 
+# 2009:
+_Births - Rhys born in ???, USA._
+
 # 2010 - The Year it all Started:
 _Births: Finley & Rebel are born in Canada, to Cambodian parents._
 ## February:
