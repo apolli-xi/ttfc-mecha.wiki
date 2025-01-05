@@ -17,10 +17,13 @@ _Births - Orion Pax born in ???, USA._
 _Births - Kyrhis Hir born in Toulouse, Fr._
 
 # 1990:
-_Births - Vanja Vuković born in ???, Socialist Republic of Serbia, USSR._
+_Births - Vanja Vuković born in Šid, Socialist Republic of Serbia, USSR._
 
 # 1993:
 _Births - Torrie O'Síoda is born to a Irish mother and a Scottish father in New York City, NY State, USA._
+
+# 1999:
+_Births - Bartholomew Henry Allen born in ???, ???._
 
 # 2007:
 _Births - Seren Roxas born in ???, USA._
