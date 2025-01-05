@@ -82,3 +82,7 @@ Births:
 ## June:
 * Maksym Adamovych successfully petitions TTFC command to set up his own team (Team Delta).
 * Construction begins on Shatterdome Delta, in Hong Kong, HK.
+
+# 2018 - 
+## May:
+* Dallas Kilroy retires after a solo takedown of a kaiju leaves him physically disabled. The Dropkick mecha prototype is left destroyed.
