@@ -33,7 +33,7 @@ Wore out Mechs like nothing else. Only pilot in the original crew to go through 
 Returned to TTFC after a few years as a retired civilian as a favour to his brother, the UK's UN Ambassador. Took control of the wayward program, turfed out the bad lot to a CIA blacksite, and started running TTFC as a proper Militia, instead of a mad science project.
 
 
-### Dallas Killroy (Ex-Pilot of DROPK1K):
+### Dallas Killroy (Ex-Pilot of Dropkick):
 > **"Dallas Kilroy shatters the Land Speed Record at 976.4 miles per hour" - The Cairo Citizen.**  
 
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
