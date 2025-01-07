@@ -38,7 +38,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 
 First Lieutenant Dallas “Dropkick” Kilroy, Senior Combat Trainer and Physician Consultant  
 42 years old, 6’2  
-Dallas “Dropkick” Kilroy joined the mech program in time to be assigned the number 0888. His mech, “DR0PK1K”, was a special model fitted with an advanced thrust and propulsion system that allowed for extremely high air mobility. Dropkick lost both of his legs in an accident where his harness malfunctioned and he was sent careening downward through the floor of his own cockpit. After this, he retired from active duty and instead took up the position of Senior Combat Trainer, wherein he helped the younger pilots become physically prepared to pilot the mechs.
+Dallas “Dropkick” Kilroy joined the mech program in time to be assigned the number 1-0008. His mech, “DR0PK1K”, was a special model fitted with an advanced thrust and propulsion system that allowed for extremely high air mobility. Dropkick lost both of his legs in an accident where his harness malfunctioned and he was sent careening downward through the floor of his own cockpit. After this, he retired from active duty and instead took up the position of Senior Combat Trainer, wherein he helped the younger pilots become physically prepared to pilot the mechs.
 
 ### Maksym Adamovych (Pilot of Megatron):
 > "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today  
@@ -98,3 +98,4 @@ When the kaiju attacks began, she was one of the experts drafted in by the newly
 
 After falling out with the TTFC command over their bastardised approach to her research (and the horrendous affects on the pilots it was forced upon), she was demoted to a consultant, only allowed to work when needed.
 
+When at her lowest, she was coerced into designing a rebuild for the new Ultra Magnus mech (Was to be 1-986), with the goal to create a way to keep Mecha on the field for longer.
