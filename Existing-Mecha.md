@@ -9,6 +9,7 @@
 | _Kyrhis Hir_     | **Lockdown**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
 | _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Ex-Pilot (Now an Underground Scavenger)**             | **Ex-Pilot (Corporal)** | Ex-Alpha  |
+| _我山 だうこ (Wagayama Dauko)_      | **Darkwing**  | `1-0025 (111)`  | `Retired`   | **Lieutenant** | **Second Lieutenant - Pilot Trainer** | Ex-Alpha |
 | _Bartholomew Henry Allen_      | **Blurr**  | `1-0111 (111)`        | `Active`            | **Pilot** | **Pilot (Corporal)** | Support & Recon |
 | _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
 | _Rowan Fonacier_     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
