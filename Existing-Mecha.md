@@ -113,7 +113,7 @@ When she came around from the surgery, she didn't even remember signing up for i
 
 Eventually, she recovered. Thanks to Orion, Kyrhis, and the others, she got quickly used to the high levels of maintenance needed to keep the neural implants... things *she* had designed... from killing her by overloading her nervous system. As soon as she could hold a digipad again, she began to design replacements for the neural implants. No-one would ever again go through what she had.
 
-For most pilots, this process was semi-reversible - the pilot could be unlinked from their designated Mecha and reassigned to a different Unit if needed. Apolli found out this was not true for her later, when she tried to resign, and command threatened to shutdown her Mecha. She couldn't unlink from Shattercast - a side affect of some idiotic TTFC Bootlicker's bastardisation of her technology. If Shattercast ever stopped communicating with her Nerual implants, the result would be fatal.
+For most pilots, this process was semi-reversible - the pilot could be unlinked from their designated Mecha and reassigned to a different Unit if needed. Apolli found out this was not true for her later, when she tried to resign, and command threatened to shutdown her Mecha. She couldn't unlink from Shattercast - a side effect of some idiotic TTFC Bootlicker's bastardisation of her technology. If Shattercast ever stopped communicating with her Neural implants, the result would be fatal.
 
 Apolli never told any other Pilot this - and keeps it secret to this day.
 
