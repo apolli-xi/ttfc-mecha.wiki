@@ -22,6 +22,9 @@ _Births - Vanja Vuković born in Šid, Socialist Republic of Serbia, USSR._
 # 1993:
 _Births - Torrie O'Síoda is born to a Irish mother and a Scottish father in New York City, NY State, USA._
 
+# 1997:
+_Births - Aydin Kozak is born to a Turkish-German family in South Germany, DE._
+
 # 1999:
 _Births - Bartholomew Henry Allen born in ???, ???._
 
