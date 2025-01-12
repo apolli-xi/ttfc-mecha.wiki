@@ -103,4 +103,24 @@ When the kaiju attacks began, she was one of the experts drafted in by the newly
 
 After falling out with the TTFC command over their bastardised approach to her research (and the horrendous affects on the pilots it was forced upon), she was demoted to a consultant, only allowed to work when needed.
 
-When at her lowest, she was coerced into designing a rebuild for the new Ultra Magnus mech (Was to be 1-986), with the goal to create a way to keep Mecha on the field for longer.
+Then Cuba happened, and everything changed.
+
+Ambus ("Call me Magnus, Damnit!"), her mentor, resigns and vanishes for the foreseeable. TTFC is thrown into turmoil by the uproar about Shatterdome Charlie, and command devolves into a quasi-fascistic dictatorship without Magnus to fight back.
+
+At this point, her lowest, she was coerced into designing a rebuild for the new Ultra Magnus mech (Was to be `1-986`), with the goal to create a way to keep Mecha on the field for longer. What she'd agreed to, she had no idea. 
+
+When she came around from the surgery, she didn't even remember signing up for it. She awoke on a cold surgical slab, naked and alone. She didn't even realise how much pain she was in until she went to move.
+
+Eventually, she recovered. Thanks to Orion, Kyrhis, and the others, she got quickly used to the high levels of maintenance needed to keep the neural implants... things *she* had designed... from killing her by overloading her nervous system. As soon as she could hold a digipad again, she began to design replacements for the neural implants. No-one would ever again go through what she had.
+
+For most pilots, this process was semi-reversible - the pilot could be unlinked from their designated Mecha and reassigned to a different Unit if needed. Apolli found out this was not true for her later, when she tried to resign, and command threatened to shutdown her Mecha. She couldn't unlink from Shattercast - a side affect of some idiotic TTFC Bootlicker's bastardisation of her technology. If Shattercast ever stopped communicating with her Nerual implants, the result would be fatal.
+
+Apolli never told any other Pilot this - and keeps it secret to this day.
+
+It was this, however, that allowed her to design the groundbreaking **Harm Reduction Technology** she introduced in Generation 2 of the Mecha, as a subtle resistance against the way her and her comrades had been abused.
+
+She then fought with the TTFC through a bitter 5 years, working her way back up the ranks - especially once the UN stepped in and put Magnus in charge.
+
+In 2020, she began to date her long-time flame, Orion Pax - lead pilot of the TTFC program.
+
+In 2024, they married in a secret ceremony only attended by their fellow pilots.
