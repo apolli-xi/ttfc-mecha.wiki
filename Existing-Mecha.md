@@ -35,7 +35,7 @@ Returned to TTFC after a few years as a retired civilian as a favour to his brot
 
 
 ### Dallas Killroy (Ex-Pilot of Dropkick):
-![](https://github.com/apolli-xi/ttfc-mecha/blob/main/Dropkick-Ref.jpg)
+![](https://github.com/apolli-xi/ttfc-mecha/blob/main/DallasRef.jpg)
 
 > **"Dallas Kilroy shatters the Land Speed Record at 976.4 miles per hour" - The Cairo Citizen.**  
 
