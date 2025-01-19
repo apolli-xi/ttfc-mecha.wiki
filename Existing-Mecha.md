@@ -127,21 +127,28 @@ In 2020, she began to date her long-time flame, Orion Pax - lead pilot of the TT
 
 In 2024, they married in a secret ceremony only attended by their fellow pilots.
 
-### Aydin Kozak (Pilot of First Aid):
+### Aydin Kozak (Pilot of `First Aid`):
 > "TTFC Faces Questions about injuries sustained by Valedictorian Medical Student in Cuba." - Washington Post
 
-**Aydin Kozak, [28 years old, they/them & he/him]**, has been in the TTFC Program in the more early stage of the** 2nd Generation**, (being number “**204**” in the line). Aydin, who also goes by “*Aid*”, their Mechs designation “**First Aid**”, is a rather short person **[159cm /  5’0.24’’]** but currently holds a position as a *Field Assistant Engineer*, while working currently as a *Medic* under their supervisor “*Rowan Fanacier*”.
+**Aydin Kozak, [28 years old, they/them & he/him]**, has been in the TTFC Program since the early days of the **2nd Generation**, (being number “`204`” in the line). 
+Aydin, who also goes by “*Aid*”, (a reference to their Mechs designation “`First Aid`”), is a rather short person **[159cm /  5’0.24’’]** and currently holds a position as a *Field Assistant Engineer*, while working directly as a *Medic* under their supervisor “*Rowan Fanacier*” (Pilot of `Ratchet`).
 
-Aydin grew up in *South Germany with a Turkish family*. Though Aydin never mentioned them, if you asked them about their Family, they wouldn’t hide the fact that they basically sold Aid off to the TTFC. After all, Aydin got their Medical School out of this, because being a Doctor was all they ever wanted to be. The fact that they formed Abandonment issues out of this is mostly not mentioned though.
+Aydin grew up in *South Germany with a Turkish family*. Though Aydin never mentioned this, if you asked them about their Family they definitely wouldn’t hide the fact that Aydin was basically sold off to the TTFC. 
+After all, Aydin got the Medical School they wanted so badly out of this, because being a Doctor was all they'd ever wanted to be. 
+The Abandonment issues they formed out of this is mostly left unsaid, however.
 
-Now, while looking pretty grim (or pissed), most of the time, under that scowly face lies a soft spark. They put their heart and soul into the (personal) research about the Kaijus. However, Aydin’s interest seemed to weird out other folks, making it hard for them to connect with people. Aydin was aware of that fact but in hindsight, they didn’t feel the need to explain themself, if they could bring results into their experiments and research. They think Action speaks louder.
+Now, while looking pretty grim (or pissed off) most of the time, under that scowl-lined face lies a soft spark. 
+They put their heart and soul into their (personal) research about the Kaiju. However, Aydin’s interest has been known to weird out other folks, making it hard for them to connect with people. 
+Aydin was well aware of that fact - but in hindsight, they didn’t feel the need to explain themself. If they could bring results into their experiments and research, they think those Actions speak far louder than the words levied against them.
 
-Besides their personal research, Aydin serves as a Medical Staff member in the TTFC and takes it seriously—so seriously that they have a detailed folder about all their patients (well the OCD adds to this.). 
+Besides their personal research, Aydin also serves as a Medical Staff member in the TTFC and takes it seriously — so seriously that they have a detailed folder about all their patients.
+(Aydin's OCD certainly helps with this.) 
 
 
 __Cuba:__
 
-On that day, after a normal day *at Shatterdome Charlie, off the coast of Cuba, home of the TTFC mad science division*, Aydin (*18 years old*) and many other people were involved in what’s now called the “`Cuba Incident`”. Aydin, being a literally trained *First Aider*, tried to help as much as they could, until they were victim of the incident, too, getting crushed in the process, only for *Blurr * (“*Bartholomew Henry Allen*”) to find them and rescue them to safety, saving their life.
+On that day, after a normal day at `Shatterdome Charlie`, off the coast of Cuba, (soon to be known as home of the TTFC *mad science division*), Aydin (at only *18 years old*) and many others were involved in what’s now known as the “`Cuba Incident`”. 
+Aydin, being a literally trained *First Aider*, tried to help as much as they could, until they too were made a victim of the incident, getting crushed by a collapsing hangar, only for *Blurr* (“*Bartholomew Henry Allen*”) to find them and rescue them, saving their life.
 
-A med. emergency surgery was carried out, doing a *splenectomy*, removing their damaged speared spleen.
-The removed Spleen causes Aydin to be at higher risk of getting serious infections or getting sicker more easily.
+An emergency surgery was carried out by *Rowan*, doing an incredibly dangerous field *splenectomy*, removing their speared spleen - the only way that Aydin could have been saved.
+The removed Spleen causes Aydin to be at higher risk of getting serious infections such as sepsis, or getting more sick with common ailments easily.
