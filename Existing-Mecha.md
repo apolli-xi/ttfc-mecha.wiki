@@ -15,6 +15,7 @@
 | _Rowan Fonacier_     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | _Aydin Kozak_               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
 | __                          | **Nickel**    | `2-0068 (268)`        | `Active`          | **Field Engineer & Medic**    | **Medic**            | Constellation |
+| _TBC_ |**Tarn**| `3-0001 (301)`         | `Active`          | **Brawler - Heavy Support**               | **Pilot - Sergeant** | Delta |
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
 | _Seren Roxas_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
