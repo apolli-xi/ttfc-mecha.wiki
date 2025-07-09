@@ -25,6 +25,10 @@
 | _Neo Matrice_    | **Jazz**  | `4-0008 (408)`            | `Active`    | **Scout**                       | **Scout (Private)** | Scouting |
 | _Torrie O'Síoda_    | **Tailgate**  | `4-0042 (442)`     | `Active`    | **Pilot**             | **Pilot (Corporal)** | |
 
+
+***
+
+
 ## Pilot Bios & Mecha References:
 ### Ambus Hammer (Ex-Pilot of Ultra Magnus):
 > **"The gruff old Scottish Pilot who was one of the first brave jockeys to leash a walking nuclear reactor" - TIME Magazine.**  
@@ -34,6 +38,9 @@ Ambus (who prefers to just be called Magnus or Mags) [52 Years Old] was the orig
 Wore out Mechs like nothing else. Only pilot in the original crew to go through 3 Mecha, with a fourth one ordered as a spare & partially completed before the `Cuba Incident`, when he retired from active duty.
 
 Returned to TTFC after a few years as a retired civilian as a favour to his brother, the UK's UN Ambassador. Took control of the wayward program, turfed out the bad lot to a CIA blacksite, and started running TTFC as a proper Militia, instead of a mad science project.
+
+
+***
 
 
 ### Dallas Killroy (Ex-Pilot of Dropkick):
@@ -49,6 +56,10 @@ His mech, Dropkick, was equipped with a one of a kind “Sleipnir Propulsion Kit
 
 After getting married and starting a family, Dallas returned to TTFC as a senior officer of the program, and took up control over the physical wellness department. He personally trained and coached pilots new and old to keep them in fighting shape.
 
+
+***
+
+
 ### Maksym Adamovych (Pilot of Megatron):
 > "Захисник Дунаю! (Danubian Defender!)" - Kyiv Today  
 
@@ -59,6 +70,10 @@ Hailing from Crimea, in Ukraine, Maksym served with the USSR's Spetsnaz until th
 He was a member of the original **Alpha Team** until the `Cuba Incident`, at which point he began to form his own unit (**Delta Team**), and was given permission to form an alternative base of operations for his team in Hong Kong.
 
 Now only seen in combat by the US-Based teams when the shit really hits the fan, **Maksym** is a commanding presence and a law unto himself when his mind is set on a goal.
+
+
+***
+
 
 ### Kyrhis Hir (Pilot of Lockdown):
 <img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/KyrRef.jpg" width=50% height=50%>  
@@ -72,6 +87,10 @@ Kyrhis Hir [37 Years Old] has been with the TTFC program since its inception and
 A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
 
 He’s rarely seen without his emotional support mechdog, Clyde, an 8-year-old companion who’s been by his side through thick and thin. Together, they embody a quiet yet unwavering dedication to the program and its often reckless recruits.
+
+
+***
+
 
 ### Orion Pax (Pilot of Optimus Prime):
 <img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/OriRef.png" width=75% height=75%>  
@@ -87,6 +106,10 @@ She loves spending time with her "wifey" and their adopted kids.
 
 As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a leadership role of the new Prime team, named after her mech.  
 
+
+***
+
+
 ### Vanja Vuković (Pilot of Misfire):
 <img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png" width=75% height=75%>  
 
@@ -97,6 +120,10 @@ Vanja Vuković [35 Years Old] was one of the original roster of TTFC Pilots (Alp
 He'd been trying to come up with an exit strategy for about a year when the `Cuba Incident` happened, and presented a golden opportunity. With Misfire being flung the length of the island and crashing into a military site, the rubble would help hide what happened... So he tore off the Mech's damaged arm, gritting his teeth as the interface transmitted the pain to his own arm, and set the crater ablaze. As he slowly slunk into the sea, he'd never felt more free. Maksym just caught sight of him leaving, but in the horrors of that day, he's likely forgotten all about the younger pilot's disappearing act.
 
 Misfire was officially written off as Missing In Action after the debris was cleared - it was obvious the Mecha had landed there and sustained heavy damage - but the lack of more Mecha Scrap leads some to venture Misfire is still out there, somewhere.
+
+
+***
+
 
 ### Apolli Nix (Pilot of Shattercast):
 > **"Billionaire, Engineer, Entrepeneur... now Mecha Pilot." - TIME Magazine.**
@@ -129,6 +156,10 @@ In 2020, she began to date her long-time flame, Orion Pax - lead pilot of the TT
 
 In 2024, they married in a secret ceremony only attended by their fellow pilots.
 
+
+***
+
+
 ### Aydin Kozak (Pilot of `First Aid`):
 > "TTFC Faces Questions about injuries sustained by Valedictorian Medical Student in Cuba." - Washington Post
 
@@ -146,11 +177,18 @@ Aydin was well aware of that fact - but in hindsight, they didn’t feel the nee
 Besides their personal research, Aydin also serves as a Medical Staff member in the TTFC and takes it seriously — so seriously that they have a detailed folder about all their patients.
 (Aydin's OCD certainly helps with this.) 
 
+
+***
+
+
 ### Elizaveta "Elita" O'Neal (Pilot of 'Elita-One'):
 > "Mastermind, PR Spin Doctress, & Pilot celebrates 4 years heading the public affairs office of TTOC" - Al Jazeera
 
 **Administrator O'Neal (38 years old)** is responsible for paperwork and to hold the publics opinion about the TTOC positive. She fulfils her duty and obligation with responsibility and care, expected from a person of her upbringing.  
 Kidding, mostly. She does do a remarkable job but hates to sit in an office or an interview while her colleagues fight and die outside without her. Born to a lawyer and housewife, she grew up wanting for nothing, till her father made a deal and couldn't fulfil it. Elizaveta, an upcoming actress at the time, was forced to join the TTOC as collateral. She never would talk to her father again. 
+
+
+***
 
 
 __Cuba:__
