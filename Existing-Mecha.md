@@ -177,20 +177,6 @@ Aydin was well aware of that fact - but in hindsight, they didn’t feel the nee
 Besides their personal research, Aydin also serves as a Medical Staff member in the TTFC and takes it seriously — so seriously that they have a detailed folder about all their patients.
 (Aydin's OCD certainly helps with this.) 
 
-
-***
-
-
-### Elizaveta "Elita" O'Neal (Pilot of 'Elita-One'):
-> "Mastermind, PR Spin Doctress, & Pilot celebrates 4 years heading the public affairs office of TTOC" - Al Jazeera
-
-**Administrator O'Neal (38 years old)** is responsible for paperwork and to hold the publics opinion about the TTOC positive. She fulfils her duty and obligation with responsibility and care, expected from a person of her upbringing.  
-Kidding, mostly. She does do a remarkable job but hates to sit in an office or an interview while her colleagues fight and die outside without her. Born to a lawyer and housewife, she grew up wanting for nothing, till her father made a deal and couldn't fulfil it. Elizaveta, an upcoming actress at the time, was forced to join the TTOC as collateral. She never would talk to her father again. 
-
-
-***
-
-
 __Cuba:__
 
 On that day, after a normal day at `Shatterdome Charlie`, off the coast of Cuba, (soon to be known as home of the TTFC *mad science division*), Aydin (at only *18 years old*) and many others were involved in what’s now known as the “`Cuba Incident`”. 
@@ -198,3 +184,15 @@ Aydin, being a literally trained *First Aider*, tried to help as much as they co
 
 An emergency surgery was carried out by *Rowan*, doing an incredibly dangerous field *splenectomy*, removing their speared spleen - the only way that Aydin could have been saved.
 The removed Spleen causes Aydin to be at higher risk of getting serious infections such as sepsis, or getting more sick with common ailments easily.
+
+***
+
+
+### Elizaveta "Elita" O'Neal (Pilot of 'Elita-One'):
+> "Mastermind, PR Spin Doctress, & Pilot celebrates 4 years heading the public affairs office of TTOC" - Al Jazeera
+
+**Administrator O'Neal (38 years old)** is responsible for paperwork and to hold the public's opinion about the TTOC positive. She fulfills her duty and obligation with responsibility and care, expected from a person of her upbringing.  
+Kidding, mostly. She does do a remarkable job but hates to sit in an office or an interview while her colleagues fight and die outside without her. Born to a lawyer and housewife, she grew up wanting for nothing, till her father made a deal and couldn't fulfill it. Elizaveta, an upcoming actress at the time, was forced to join the TTOC as collateral. She never would talk to her father again. 
+
+
+***
