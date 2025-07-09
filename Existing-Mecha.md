@@ -146,6 +146,12 @@ Aydin was well aware of that fact - but in hindsight, they didn’t feel the nee
 Besides their personal research, Aydin also serves as a Medical Staff member in the TTFC and takes it seriously — so seriously that they have a detailed folder about all their patients.
 (Aydin's OCD certainly helps with this.) 
 
+### Elizaveta "Elita" O'Neal (Pilot of 'Elita-One'):
+> "Mastermind, PR Spin Doctress, & Pilot celebrates 4 years heading the public affairs office of TTOC" - Al Jazeera
+**Administrator O'Neal (38 years old)** is responsible for paperwork and to hold the publics opinion about the TTOC positive. She fulfils her duty and obligation with responsibility and care, expected from a person of her upbringing. 
+ 
+Kidding, mostly. She does do a remarkable job but hates to sit in an office or an interview while her colleagues fight and die outside without her. Born to a lawyer and housewife, she grew up wanting for nothing, till her father made a deal and couldn't fulfil it. Elizaveta, an upcoming actress at the time, was forced to join the TTOC as collateral. She never would talk to her father again. 
+
 
 __Cuba:__
 
