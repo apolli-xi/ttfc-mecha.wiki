@@ -31,6 +31,13 @@ With this generation, the **TTFC** started to win. The advanced mecha designed h
 
 These mecha are designated with the prefix 3-, and are the most common generation, mass-produced as they were. Any black-market Mecha parts would come from this generation due to the prolificity of the Mecha, and are viewed by most pilots as reliable, safe Mecha - Machines to count on.
 
+### Generation 3.5 (Seekers):
+Generation 3.5 Seekers were an iterative development on the Generation 3 design, featuring all the benefits of the previous two generations, and Apolli's newest development - self-contained flight technology.
+
+The armouring on these Mecha are lighter than typical, to ensure the thrusters can manage to lift the massive machines off the ground, and they feature deployable wings/airbrakes.
+
+Very expensive to build due to the high number of very specialised components - limited to one Air Wing, under the command of Alyona Valieva.
+
 ### Generation 4:
 The newest Mecha designed & built by **TTFC**, these units are more generalised, and require less tailoring and alterations to be moved between pilots. They're also the first generation where there was no requirement for pilots to undergo the incredibly invasive & dangerous surgery previously required to allow them to pilot the mecha.
 
