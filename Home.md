@@ -5,7 +5,7 @@ Humans are tiny by comparison, so they build Mechs and experiment in horrifying 
 (In this AU we disregard the existence of Cybertron/Cybertronians/Transformers. We are on our own.)  
 _**'Till All Are One.**_
 
-## Bases of Operation:
+# Bases of Operation:
 * Shatterdome Alpha (Washington State, USA) (HQ of TTOC & Home of Team Prime (Ori, Kyr, Apolli, etc))
 * Shatterdome Beta (Gibraltar, GB (Located in the Med)) (Home of Team Constellation (Aydin, Roddy, Cos, Cee))
 * Shatterdome Charlie (Ruins off the coast of Havana, Cuba)
