@@ -15,6 +15,7 @@ _Births - Apolli Nix born in Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliog
 
 # 1986:
 _Births - Alyona Valieva born in Petrograd, Russian SFSR, USSR_
+_Births - Elizavta O'Neal born in Székesfehérvár, Hungary._
 
 # 1987:
 _Births - Orion Pax born in ???, USA._
