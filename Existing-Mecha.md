@@ -19,7 +19,7 @@
 | __                          | **Nickel**    | `2-0068 (268)`        | `Active`          | **Field Engineer & Medic**    | **Medic**            | Constellation |
 | _TBC_ |**Tarn**| `3-0001 (301)`         | `Active`          | **Brawler - Heavy Support**               | **Pilot - Sergeant** | Delta |
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
-| _Alyona Valieva_ |**Voidlight**| `3-0024 (324)`         | `Active`          | **Air Commander**               | **Pilot** | Seeker Air Wing |
+| _Alyona Valieva_ |**Voidlight**| `3-0024 (324)`         | `Active`          | **Unit Commander**               | **Pilot** | Seeker Air Wing |
 | _Seren Roxas_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
 | _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`    | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
