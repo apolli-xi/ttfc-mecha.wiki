@@ -13,7 +13,7 @@
 | _我山 だうこ (Wagayama Dauko)_      | **Darkwing**  | `1-0025 (125)`  | `Retired`   | **Lieutenant** | **Second Lieutenant - Pilot Trainer** | Ex-Alpha |
 | _Elizaveta "Elita" O'Neal_      | **Elita-One** | `1-0100 (101)`  | `Semi-Retired`   | **Administrator & Pilot** | **Administrator (Warrant Officer - Head of Public Relations)** | Central Command |
 | _Bartholomew Henry Allen_      | **Blurr**  | `1-0111 (111)`        | `Active`            | **Pilot** | **Pilot (Corporal)** | Support & Recon |
-| _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer**              | **Design Engineer - Chief of Repair Crews** | Prime |
+| _Apolli Nix_     | **Shattercast**    | `2-0000 (200)`        | `Active`            | **Field Engineer & Unit Commander**              | **Design Engineer - Chief of Repair Crews** | Prime |
 | _Rowan Fonacier_     | **Ratchet**    | `2-0001 (201)`        | `Active`            | **Field Engineer & Medic**              | **Chief Medical Officer** | Prime |
 | _Aydin Kozak_               | **First Aid** | `2-0004 (204)`        | `Active`          | **Field Assistant Engineer**    | **Medic**            | Constellation |
 | __                          | **Nickel**    | `2-0068 (268)`        | `Active`          | **Field Engineer & Medic**    | **Medic**            | Constellation |
