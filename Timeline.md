@@ -17,7 +17,7 @@ _Births - Apolli Nix born in Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliog
 _Births - Alyona Valieva born in Petrograd, Russian SFSR, USSR_  
 
 # 1987:
-_Births - Orion Pax born in ???, USA._
+_Births - Orion Pax born in ???, USA._  
 _Births - Elizavta O'Neal born in Székesfehérvár, Hungary._
 
 # 1988:
