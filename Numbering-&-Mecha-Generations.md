@@ -36,7 +36,10 @@ Generation 3.5 Seekers were an iterative development on the Generation 3 design,
 
 The armouring on these Mecha are lighter than typical, to ensure the thrusters can manage to lift the massive machines off the ground, and they feature deployable wings/airbrakes.
 
-Very expensive to build due to the high number of very specialised components - limited to one Air Wing, under the command of Alyona Valieva.
+Very expensive to build due to the high number of very specialised components.
+
+They are organised into Air Wings, such as the one located at Shatterdome Alpha, under the command of Alyona Valieva.
+Other wings include New York State, California State, and Nevada State.
 
 ### Generation 4:
 The newest Mecha designed & built by **TTFC**, these units are more generalised, and require less tailoring and alterations to be moved between pilots. They're also the first generation where there was no requirement for pilots to undergo the incredibly invasive & dangerous surgery previously required to allow them to pilot the mecha.
