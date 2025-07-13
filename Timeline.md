@@ -81,10 +81,10 @@ _Births: Finley & Rebel are born in Canada, to Cambodian parents._
 * Construction work finishes on Shatterdome Beta, in Gibraltar, GB.
 * 31st December 2009 - Ultra Magnus & Megatron finished, ready for trials. Humanity mourns their lost, and hopes for a brighter future with their nuclear-powered defenders.
 
-# 2010 - 
+# 2011 - 
 Births:
 ## January:
-* 1st January, 2010 - Ambus (Ultra Magnus) and Maksym (Megatron) begin training in the coastal areas near their bases.
+* 1st January, 2011 - Ambus (Ultra Magnus) and Maksym (Megatron) begin training in the coastal areas near their bases.
 * Construction of Ultra Magunasu begins at Shatterdome Alpha, based on the design for Ultra Magnus (Mk2).
 * Dominus Hammer (Ultra Magunasu) reassigned to Shatterdome Alpha for familiarisation with techniques and processes.
 
