@@ -1,6 +1,6 @@
-## TTFC Roster:
+## TTOC Roster:
 
-| Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTFC Rank       | Team          |
+| Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTOC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
 | _Dallas Killroy_ | **Dropkick**        | `0-0008 (008)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
@@ -18,6 +18,7 @@
 | __                          | **Nickel**    | `2-0068 (268)`        | `Active`          | **Field Engineer & Medic**    | **Medic**            | Constellation |
 | _TBC_ |**Tarn**| `3-0001 (301)`         | `Active`          | **Brawler - Heavy Support**               | **Pilot - Sergeant** | Delta |
 | _Finley/Rebel Nix_ |**Ruptor**| `3-0011 (311)`         | `Active`          | **Demolition Crew**               | **Engineering Corporals** | Construction |
+| _Alyona Valieva_ |**Voidlight**| `3-0024 (324)`         | `Active`          | **Air Commander**               | **Pilot** | Seeker Air Wing |
 | _Seren Roxas_ |**Bumblebee**| `3-0051 (351)`         | `Active`          | **Scout**               | **Scout (Private)** | Scouting |
 | _Roddy_ |**Rodimus ("Rodimus Prime")**| `3-0099 (399)`         | `Active`          | **Pilot**               | **Pilot (Corporal)** | Constellation|
 | _Cosmos Detrit_  | **Cyclonus**  | `4-0004 (404)`        | `Active`    | **Team Leader**                 | **Pilot (Corporal)** | Constellation |
@@ -115,7 +116,7 @@ As `Optimus Prime`'s pilot, Ori's impeccable record has been reflected with a le
 
 
 ### Vanja Vuković (Pilot of Misfire):
-<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png" width=75% height=75%>  
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/VanRef.png" width=50% height=50%>  
 
 _A meme poster of Vanja, made by an unknown TTFC Employee. It shows Vanja with text overlaid saying "It's nothing some Ibuprofen and a CENSORED and five CENSORED and a head injury and CENSORED off and CENSORED myself can't fix." Vanja is wearing their pink & white flight suit, has medium-long black hair, and a silver stud piercing in their left ear._  
 
@@ -192,11 +193,29 @@ The removed Spleen causes Aydin to be at higher risk of getting serious infectio
 ***
 
 
-### Elizaveta "Elita" O'Neal (Pilot of 'Elita-One'):
+### Elizaveta "Elita" O'Neal (Pilot of `Elita-One`):
 > "Mastermind, PR Spin Doctress, & Pilot celebrates 4 years heading the public affairs office of TTOC" - Al Jazeera
 
 **Administrator O'Neal (38 years old)** is responsible for paperwork and to hold the public's opinion about the TTOC positive. She fulfills her duty and obligation with responsibility and care, expected from a person of her upbringing.  
 Kidding, mostly. She does do a remarkable job but hates to sit in an office or an interview while her colleagues fight and die outside without her. Born to a lawyer and housewife, she grew up wanting for nothing, till her father made a deal and couldn't fulfill it. Elizaveta, an upcoming actress at the time, was forced to join the TTOC as collateral. She never would talk to her father again. 
+
+
+***
+
+
+### Alyona Valieva (Pilot of `Voidlight`):
+
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/voidy-ref.png" width=25% height=25%>
+
+> "The Seekers: Seeking out threats for your safety!" - TIME Magazine
+
+A British russian woman, born 1986, Alyona grew up an only child in England with her Russian father and British mother. 
+
+Having heard the call of the sky her whole life, Valieva enlisted in the army only a year after finishing high school, aiming for the position of a pilot. Years later, she would become one of the heroes to face the first alien invasion, fighting to the very end of her strength and losing her leg in the process.
+
+Even after the blow to her health, she remained in the armed forces, taking the position of mission control and helping guide the newly emerging mech pilots through their battles.
+
+For a long time, her injury prevented her from fighting directly, but due to the rapid progress in the field of bionic technology, she was able to join the ranks of pilots only a few years later. Then, Valieva took up her old call sign Voidlight, along with a mech of the same name, becoming one of many Seeker-class pilots who defend our citizens at their most vulnerable. 
 
 
 ***
