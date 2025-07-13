@@ -3,10 +3,10 @@
 | Pilot            | Mecha Designation  | Serial Number   | Status              | Field Position                  | TTOC Rank       | Team          |
 | :----------:     | :---------------:  | :-----------:   | :-----------------: | :-------------:                 |:-------------:  | :-------------:|
 | _John Doe_       | **PROT-01**        | `0-0001 (001)`        | `DESTROYED`         | `REDACTED`                      | **UNKNOWN**                     | Development |
-| _Dallas Killroy_ | **Dropkick**        | `0-0008 (008)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| (Ex)Alpha |
-| _Ambus Hammer_   | **Ultra Magnus**   | `1-0001 (001)`  `1-0007 (007)`  `1-0010 (010)` | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | (Ex)Alpha |
+| _Dallas Killroy_ | **Dropkick**        | `0-0008 (008)`        | `Retired`           | **Lieutenant**                  | **First Lieutenant - Pilot Trainer**| Ex-Alpha |
+| _Ambus Hammer_   | **Ultra Magnus**   | `1-0001 (001)`  `1-0007 (007)`  `1-0010 (010)` | `Retired`           | **Field Commander**             | **Brigadier General  - Head of the TTFC Program** | Ex-Alpha |
 | _Maksym Adamovych_   | **Megatron**   | `1-0002 (002)` `1-0011 (011)`        | `Active`            | **Unit Commander**              | **General of Delta Team & HK Outpost** | Delta |
-| _Dominus Hammer_   | **Ultra Magunasu** | `1-0003 (003)`  `1-0005 (005)`| `Killed in Action`           | **Heavy Fire Support** | **Pilot (Lieutenant)** | Alpha |
+| _Dominus Hammer_   | **Ultra Magunasu** | `1-0003 (003)`  `1-0005 (005)`| `Killed in Action`           | **Heavy Fire Support** | **Pilot (Lieutenant)** | Ex-Alpha |
 | _Kyrhis Hir_     | **Lockdown**          | `1-0013 (013)`        | `Active`            | **Team Leader**                 | **Pilot (Corporal)** | Prime |
 | _Orion Pax_      | **Optimus Prime**  | `1-0014 (014)`        | `Active`            | **Field Commander**             | **Lead Pilot - Staff Sergeant** | Prime |
 | _Vanja Vuković_      | **Misfire**  | `1-0016 (016)`        | `Missing in Action`            | **Ex-Pilot (Now an Underground Scavenger)**             | **Ex-Pilot (Corporal)** | Ex-Alpha  |
