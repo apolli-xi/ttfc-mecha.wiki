@@ -76,7 +76,7 @@ Now only seen in combat by the US-Based teams when the shit really hits the fan,
 
 
 ### Kyrhis Hir (Pilot of Lockdown):
-<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/KyrRef.jpg" width=50% height=50%>  
+<img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/kyr-ref.png" width=50% height=50%>  
 
 _A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching one arm out to the viewer. The captioning says "TTOC: Join Us!"._
 
