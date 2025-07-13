@@ -14,7 +14,7 @@ _Births - Dallas Kilroy born in Cairo, Illinois, USA._
 _Births - Apolli Nix born in Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch, Wales, GB._
 
 # 1986:
-_Births - Alyona Valieva born in York, England._
+_Births - Alyona Valieva born in Petrograd, Russian SFSR, USSR_
 
 # 1987:
 _Births - Orion Pax born in ???, USA._
