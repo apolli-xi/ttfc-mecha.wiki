@@ -78,15 +78,19 @@ Now only seen in combat by the US-Based teams when the shit really hits the fan,
 ### Kyrhis Hir (Pilot of Lockdown):
 <img src="https://github.com/apolli-xi/ttfc-mecha/blob/main/KyrRef.jpg" width=50% height=50%>  
 
-_A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching one arm out to the viewer. The captioning says "TTFC: Join Us!"._
+_A Propaganda poster featuring Kyrhis in his red & yellow pilot suit, reaching one arm out to the viewer. The captioning says "TTOC: Join Us!"._
 
 > "Wait, are you saying this one BREATHES FIRE?" - UN Accountability Committee Hearing
 
-Kyrhis Hir [37 Years Old] has been with the TTFC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability—always ready for a chat or a reassuring head pat.
+* Kyrhis Hir [37 Years Old] has been with the TTOC program since its inception and stands out both for his towering height (1.9m / 6'3") and the equally imposing size of his mech, 50 meters tall. Despite his intimidating presence and resting serious face, he's known for his chill demeanor and approachability — always ready for a chat or a reassuring head pat.
+* Addons: CLYDE
+  * 8 
+  * 1m20 
+  * Support cyberdog 
+  * Mental and physical help 
+* Kyrhis was one of the first to join the newly formed Mech program of the TTOC. His rather calm and laid back temperament belie his past, but brings comfort to newer recruits that knows they can come to him for help. Presumably widowed as his late husband has been MIA since the Cuba incident.
+* Usually seen alongside Orion
 
-A steadfast "team dad," he’s the first to drag injured crew members to the infirmary, ensure they’re fed, and silently supervise until he’s satisfied they’ve taken care of themselves. His protective instincts stem from witnessing too much over the years, and he’s resolved to look out for the next generation of pilots.
-
-He’s rarely seen without his emotional support mechdog, Clyde, an 8-year-old companion who’s been by his side through thick and thin. Together, they embody a quiet yet unwavering dedication to the program and its often reckless recruits.
 
 
 ***
